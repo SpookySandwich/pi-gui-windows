@@ -5,6 +5,8 @@
 
 Upstream [minghinmatthewlam/pi-gui](https://github.com/minghinmatthewlam/pi-gui) only provides official pre-compiled releases for **macOS** and **Linux**. This repository provides the pre-packaged Windows version built from [SpookySandwich](https://github.com/SpookySandwich)'s Windows support port.
 
+[中文版阅读 (Chinese version)](README_ZH.md)
+
 ---
 
 ## 🚀 Installation
@@ -43,4 +45,6 @@ Make sure you have the following installed:
 
 ---
 
-*Disclaimer: This repository is a community-driven release helper to distribute the Windows port of `pi-gui`.*
+> [!IMPORTANT]  
+> **🤖 AI Acknowledgment**  
+> This repository, including its automation scripts, documentation structure, and release packaging setup, was developed with the assistance of an AI coding agent.
